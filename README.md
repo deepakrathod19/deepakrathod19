@@ -1,216 +1,171 @@
-<!-- Profile Banner -->
-
-
-<!-- Typing Animation -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=AI+%26+Data+Science+Enthusiast;Full+Stack+Developer;Python+Specialist;Machine+Learning+Explorer;Cloud+Computing+Advocate" alt="Typing SVG" />
-  </a>
-</div>
 
-<h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-  Hello, I'm Deepak Rathod
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h1>
+# 👋 Hi, I'm Deepak Rathod
 
-<!-- Snake Animation -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+**AI & Data Science Engineer | Full Stack Developer | Open Source Enthusiast**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/deepakrathod19)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/deepakrathod19)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:rad82377@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4CAF50?style=for-the-badge&logo=vercel)](https://deepakrathod.vercel.app)
+
+---
+
+**📍 Pune, India** | **🎓 Final Year BE Student** | **🏆 9.17 CGPA**
+
 </div>
 
 ---
 
-## 🚀 About Me
+## 🎯 What I Do
 
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-- 🎓 **B.E. in Artificial Intelligence & Data Science** 
-  - **University:** Savitribai Phule Pune University
-  - **College:** Jai Hind College of Engineering
-  - **SGPA:** 9.17/10.0 🏆
-
-- 💼 **Professional Experience:**
-  ```
-  ├── Python Developer Intern @ Sanyu Infotech Pvt Ltd
-  │   ├── Real-time project development
-  │   ├── Core & Advanced Python
-  │   ├── Database management
-  │   ├── Frontend integration
-  │   └── AWS & DevOps
-  │
-  └── Software Development Intern @ Perpetuuiti Technosoft
-      ├── CRUD application development
-      ├── Python programming
-      ├── Problem-solving
-      └── Team collaboration
-  ```
-
-- 🌱 Currently exploring: **Machine Learning**, **Computer Vision**, **Cloud Architecture**
-- 👯 Looking to collaborate on **Open Source Projects** and **AI/ML initiatives**
-- 💬 Ask me about **Python**, **Django**, **Angular**, **AWS**, **Data Science**
-- ⚡ Fun fact: I love turning complex problems into simple, elegant solutions!
+- 🚀 **Build scalable web & data applications** using Python, Django, React, and SQL
+- 🤖 **Solve real-world problems with Machine Learning** (Regression, Classification, NLP basics)
+- ⚙️ **Full-stack development** with focus on backend optimization and data pipelines
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Technical Stack
 
-### Languages & Frameworks
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</div>
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 
-### Frameworks & Libraries
-<div align="center">
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-</div>
+### 🎨 Frameworks & Libraries
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 
-### Databases & Cloud
-<div align="center">
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud"/>
-  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku"/>
-</div>
+### 📊 Data Science & ML
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat&logo=python&logoColor=white)
 
-### AI/ML & Data Science
-<div align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-</div>
-
-### Development Tools
-<div align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-</div>
+### 🛠️ Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
 
 ---
 
-## 📊 GitHub Analytics
+## 💼 Professional Experience
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=deepakrathod1980&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakrathod1980&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
+### 🔷 Full Stack Developer Intern
+**Sanyu Infotech Pvt Ltd** | *Dec 2024 - Feb 2025*
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=deepakrathod1980&theme=tokyonight" alt="GitHub Streak"/>
-</div>
+- Worked with **Django, Angular, AWS, DevOps** on production systems
+- Developed scalable backend services using Django REST framework
+- Integrated frontend and backend components for seamless user experience
+- Implemented DevOps practices for continuous deployment
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=deepakrathod1980&theme=darkhub&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies"/>
-</div>
-
-<div align="center">
-  <img src="https://activity-graph.herokuapp.com/graph?username=deepakrathod1980&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
-</div>
+**Tech Stack:** Python, Django, Angular, AWS, DevOps, PostgreSQL
 
 ---
 
-## 🎯 Current Focus
+### 🔷 Python Development Intern
+**Perpetuuiti Technosoft** | *Aug - Sept 2024*
 
-```python
-class DeepakRathod:
-    def __init__(self):
-        self.name = "Deepak Rathod"
-        self.role = "AI & Data Science Enthusiast"
-        self.language_spoken = ["English", "Hindi", "Marathi"]
-        self.current_focus = [
-            "Machine Learning",
-            "Deep Learning", 
-            "Cloud Architecture",
-            "Full Stack Development"
-        ]
-        self.hobbies = [
-            "Coding",
-            "Problem Solving", 
-            "Learning New Technologies",
-            "Open Source Contributing"
-        ]
-    
-    def say_hi(self):
-        print("Thanks for dropping by! Let's connect and build something amazing together.")
+- Built **CRUD systems** with Django framework
+- Implemented database operations for application data management
+- Debugged and optimized code for better performance
+- Collaborated with team members in Agile environment
 
-me = DeepakRathod()
-me.say_hi()
-```
+**Tech Stack:** Python, Django, MySQL, REST APIs
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Featured Projects
+
+### 🌟 LearnBridge - Real-time Doubt-Solving Platform
+**Impact: 1000+ Students**
+
+> A comprehensive platform connecting students with peers for real-time academic support and collaborative learning.
+
+**Tech Stack:** React, TypeScript, Supabase
+
+**Key Features:**
+- ⚡ Real-time doubt posting and resolution
+- 🔐 Secure user authentication
+- 📊 Learning analytics dashboard
+- 💬 Interactive discussion forums
+- 📱 Mobile-responsive design
+
+---
+
+### 📝 EduExam - Online Examination System
+
+> Role-based examination platform with automated grading and comprehensive analytics for educators and students.
+
+**Tech Stack:** Django, MySQL
+
+**Key Features:**
+- 👥 Multi-role authentication (Admin, Teacher, Student)
+- ⏱️ Timed exams with auto-submission
+- 📊 Automated grading system
+- 📈 Detailed performance analytics
+- 🔒 Secure exam environment
+
+---
+
+## 🎓 Certifications & Achievements
+
+✅ **NPTEL Elite** - Python for Data Science  
+✅ **Google Cloud Computing Foundations** - Cloud Technology  
+✅ **C++ Programming** - A Grade (Alphabet Computer Education)  
+✅ **9.17 CGPA** - Academic Excellence  
+📄 **Published Researcher** - "Learn-Bridge" paper in IJARSCT (2025)
+
+---
+
+## 🎯 Looking For
+
+Entry-level opportunities in:
+- 🤖 **Data Science & AI/ML**
+- 💻 **Python Development**
+- 🌐 **Full-Stack Development**
+- 📊 **Backend Engineering**
+
+**Location:** Pune / Remote  
+**Availability:** Immediate (Graduating May 2025)
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always excited to:
+- 💼 Discuss opportunities and collaborations
+- 📚 Share knowledge and learn from others
+- 🤝 Contribute to open-source projects
+- 🚀 Build innovative solutions together
 
 <div align="center">
-  <img src="https://img.shields.io/badge/SGPA-9.17/10.0-brightgreen?style=for-the-badge" alt="SGPA"/>
-  <img src="https://img.shields.io/badge/Python-Certified-blue?style=for-the-badge&logo=python" alt="Python Certified"/>
-  <img src="https://img.shields.io/badge/C++-Certified-blue?style=for-the-badge&logo=cplusplus" alt="C++ Certified"/>
-  <img src="https://img.shields.io/badge/NSS-Volunteer-orange?style=for-the-badge" alt="NSS"/>
-</div>
 
----
+[![Email](https://img.shields.io/badge/Email-rad82377@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:rad82377@gmail.com)
+[![Phone](https://img.shields.io/badge/WhatsApp-%2B91%209307491930-25D366?style=for-the-badge&logo=whatsapp)](https://wa.me/919307491930)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-deepakrathod19-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/deepakrathod19)
+[![GitHub](https://img.shields.io/badge/GitHub-deepakrathod19-181717?style=for-the-badge&logo=github)](https://github.com/deepakrathod19)
+[![Portfolio](https://img.shields.io/badge/Portfolio-deepakrathod.vercel.app-4CAF50?style=for-the-badge&logo=vercel)](https://deepakrathod.vercel.app)
 
-## 📈 Coding Activity
-
-<!--START_SECTION:waka-->
-```text
-Python       12 hrs 45 mins  ████████████░░░░░░░░░░░░░   48.52%
-JavaScript    6 hrs 32 mins  ██████░░░░░░░░░░░░░░░░░░░   24.87%
-Java          3 hrs 21 mins  ███░░░░░░░░░░░░░░░░░░░░░░   12.78%
-HTML/CSS      2 hrs 14 mins  ██░░░░░░░░░░░░░░░░░░░░░░░    8.53%
-SQL           1 hr 23 mins   █░░░░░░░░░░░░░░░░░░░░░░░░    5.30%
-```
-<!--END_SECTION:waka-->
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-  <a href="mailto:rad82377@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/deepak-rathod-b37a57268">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/deepakrathod1980">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="tel:+919307491930">
-    <img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"/>
-  </a>
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=deepakrathod1980&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/deepakrathod1980?label=Followers&style=social" alt="GitHub Followers"/>
-  <img src="https://img.shields.io/github/stars/deepakrathod1980?label=Stars&style=social" alt="GitHub Stars"/>
-</div>
+
+### 💭 Fun Facts About Me
+
+- 🎮 Love solving algorithmic challenges on LeetCode
+- 📚 Passionate about continuous learning and growth
+- 🌱 Active in tech community and open-source initiatives
+- 💡 Always eager to solve real-world problems with code
+- 🤝 Believe in collaborative development and knowledge sharing
 
 ---
 
-<!-- Footer Animation -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=footer&text=Thank%20You%20for%20Visiting!&fontSize=42&fontAlignY=65&desc=Let's%20connect%20and%20build%20something%20amazing%20together!&descAlignY=51&descAlign=50"/>
-</div>
